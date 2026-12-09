@@ -1,0 +1,5 @@
+.aqi_python_packages/
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml

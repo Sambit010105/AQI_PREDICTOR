@@ -1,0 +1,10 @@
+Input: C:\Users\SAMBIT JHA\Downloads\Siliguri_AQI_2025_Sheet - April.csv
+Usable complete rows: 623
+Date range: 2025-04-01 00:00:00 to 2025-04-30 23:00:00
+Training rows: 498
+Chronological test rows: 125
+AQI categories: Good, Moderate, Poor, Satisfactory, Very Poor
+Selected model by macro F1: Random Forest
+Test accuracy: 0.928
+Test macro F1: 0.938
+Task: classify AQI category from same-hour pollutant readings; this is not a next-hour forecast.

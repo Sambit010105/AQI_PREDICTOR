@@ -1,0 +1,1 @@
+"""AQI prediction API package."""

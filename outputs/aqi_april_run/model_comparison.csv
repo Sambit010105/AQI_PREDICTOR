@@ -1,0 +1,5 @@
+model,accuracy,macro_f1
+Random Forest,0.928,0.9380389651868413
+Gradient Boosting,0.928,0.9380389651868413
+Extra Trees,0.904,0.9144920064494281
+Logistic Regression,0.84,0.8572705613641286
